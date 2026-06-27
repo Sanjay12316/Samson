@@ -11,6 +11,7 @@ public class ToLearnGetSize {
 		driver.manage().window().maximize();
 		
 		 driver.get("https://www.flipkart.com/");
+		System.out.println("Hello Github");
 		 
 		 
 		 Dimension size = driver.manage().window().getSize();
