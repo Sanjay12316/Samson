@@ -1,0 +1,21 @@
+package webdriverMths;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ToLearnCloseAndQuit {
+	public static void main(String[] args) throws InterruptedException {
+		
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://www.shopperstack.com/products_page/51");
+		Thread.sleep(30000);
+		
+		driver.findElement(By.id("compare")).click();
+		
+		
+		driver.quit();
+		
+	}
+
+}
